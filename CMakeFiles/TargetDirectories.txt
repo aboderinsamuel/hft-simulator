@@ -1,0 +1,3 @@
+C:/Users/USER/CLionProjects/anew/CMakeFiles/anew.dir
+C:/Users/USER/CLionProjects/anew/CMakeFiles/edit_cache.dir
+C:/Users/USER/CLionProjects/anew/CMakeFiles/rebuild_cache.dir
